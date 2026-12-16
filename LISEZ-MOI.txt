@@ -1,0 +1,7 @@
+OCCULTE LAUNCHER — SITE WEB
+
+Le dossier contient index.html et Occulte-Setup.exe.
+Le bouton de téléchargement pointe vers Occulte-Setup.exe : gardez les deux fichiers dans le même dossier lors de la publication.
+
+Jeux affichés : Dreamcore (bêta test), Occulte (en construction).
+Crédits : développeur thithitops ; soutien loulougris.

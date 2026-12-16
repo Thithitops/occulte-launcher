@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Occulte Launcher : retrouvez Dreamcore, Occulte et les prochains jeux au même endroit.">
+  <title>Occulte Launcher</title>
+  <style>
+    :root {
+      --bg: #0b0b0d; --panel: #141417; --panel-hover: #1b1b20;
+      --text: #f4f4f5; --muted: #a1a1aa; --red: #d71920;
+      --red-hover: #f0222b; --border: #29292f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; background: var(--bg); color: var(--text);
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+    }
+    header {
+      min-height: 70px; display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; padding: 0 clamp(20px, 7vw, 100px);
+      border-bottom: 1px solid var(--border); background: #0e0e10;
+    }
+    .brand { font-size: 16px; font-weight: 850; letter-spacing: 1.4px; }
+    .brand span, h1 span { color: var(--red); }
+    .top-note { color: var(--muted); font-size: 12px; }
+    main { width: min(900px, calc(100% - 40px)); margin: 0 auto; }
+    .hero { text-align: center; padding: 76px 0 56px; }
+    .eyebrow {
+      display: inline-block; color: #ff8589; background: #2a1012;
+      border: 1px solid #4a191d; border-radius: 999px;
+      padding: 7px 12px; font-size: 10px; font-weight: 750;
+      letter-spacing: 1.5px; text-transform: uppercase;
+    }
+    h1 { font-size: clamp(36px, 7vw, 60px); margin: 20px 0 12px; letter-spacing: -2px; }
+    .intro { color: var(--muted); line-height: 1.7; max-width: 520px; margin: 0 auto; }
+    .download {
+      display: inline-flex; align-items: center; justify-content: center;
+      margin-top: 28px; padding: 15px 24px; border-radius: 7px;
+      background: var(--red); color: white; text-decoration: none;
+      font-size: 13px; font-weight: 850; letter-spacing: .5px; transition: .2s;
+    }
+    .download:hover { background: var(--red-hover); transform: translateY(-2px); }
+    .small-note { color: #777780; font-size: 12px; margin-top: 11px; }
+    .section-title { font-size: 19px; margin: 8px 0 16px; }
+    .games { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+    .game {
+      background: var(--panel); border: 1px solid var(--border);
+      border-radius: 10px; padding: 20px; transition: .2s;
+    }
+    .game:hover { background: var(--panel-hover); border-color: #494950; }
+    .game-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .game h3 { margin: 0; font-size: 17px; }
+    .game p { color: var(--muted); font-size: 13px; line-height: 1.5; margin: 12px 0 0; }
+    .status {
+      white-space: nowrap; border-radius: 999px; padding: 5px 8px;
+      font-size: 9px; font-weight: 800; letter-spacing: .7px;
+      color: #ffb1b4; background: #351417; border: 1px solid #572126;
+    }
+    .status.build { color: #d4d4d8; background: #252529; border-color: #3a3a42; }
+    .credits {
+      margin: 44px 0 22px; padding: 19px 20px; text-align: center;
+      border: 1px solid var(--border); border-radius: 10px; background: #101013;
+    }
+    .credits h2 { font-size: 14px; margin: 0 0 12px; letter-spacing: 1px; text-transform: uppercase; }
+    .credit-line { color: var(--muted); font-size: 13px; line-height: 1.9; }
+    .credit-line strong { color: var(--text); font-weight: 650; }
+    .security {
+      margin: 0 0 28px; padding: 16px 18px; text-align: center;
+      background: #8f1118; border: 1px solid #e12a32; border-radius: 7px;
+      color: #fff; font-size: 12px; line-height: 1.7;
+    }
+    .security strong { font-weight: 850; }
+    .security .question { display: block; margin-top: 7px; font-weight: 800; }
+    footer {
+      border-top: 1px solid var(--border); padding: 18px 20px;
+      text-align: center; color: #73737c; font-size: 11px;
+    }
+    @media (max-width: 600px) {
+      header { min-height: 62px; }
+      .top-note { display: none; }
+      .hero { padding: 60px 0 44px; }
+      .game-top { align-items: flex-start; flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">OCCULTE <span>LAUNCHER</span></div>
+    <div class="top-note">Tous vos jeux au même endroit</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">Un launcher · Plusieurs jeux</div>
+      <h1>OCCULTE <span>LAUNCHER</span></h1>
+      <p class="intro">
+        Retrouvez les jeux de l'univers Occulte au même endroit.
+        Téléchargez le launcher et découvrez les projets disponibles.
+      </p>
+      <a class="download" href="Occulte-Setup.exe" download>TÉLÉCHARGER LE LAUNCHER</a>
+      <div class="small-note">Windows · Gratuit</div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Les jeux</h2>
+      <div class="games">
+        <article class="game">
+          <div class="game-top">
+            <h3>Dreamcore</h3>
+            <span class="status">BÊTA TEST</span>
+          </div>
+          <p>Le jeu est actuellement en phase de bêta test.</p>
+        </article>
+        <article class="game">
+          <div class="game-top">
+            <h3>Occulte</h3>
+            <span class="status build">EN CONSTRUCTION</span>
+          </div>
+          <p>Le développement du jeu est en cours.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="credits">
+      <h2>Crédits</h2>
+      <div class="credit-line"><strong>Développeur :</strong> thithitops</div>
+      <div class="credit-line"><strong>Soutien :</strong> loulougris</div>
+    </section>
+
+    <section class="security" aria-label="Avertissement de sécurité">
+      <strong>Un admin ne vous demandera JAMAIS vos mots de passe pour vous aider.</strong>
+      <span class="question">Comment reconnaître un admin ?</span>
+      Le logo de l'application en icône, le titre « ADMIN » et un fond rouge.
+    </section>
+  </main>
+
+  <footer>© 2026 Occulte Launcher · Tous droits réservés</footer>
+</body>
+</html>
